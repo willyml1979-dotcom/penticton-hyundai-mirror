@@ -1,7 +1,7 @@
 {
   "dealership": "Penticton Hyundai",
-  "generated_at": "2026-11-18T21:55:35",
-  "vehicle_count": 216,
+  "generated_at": "2026-12-10T18:40:14",
+  "vehicle_count": 210,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -17,25 +17,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Ford Escape SE",
-      "vin": "1FMCU9GX6FUC51286",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/eb19db25cf39.html",
-      "year": 2015,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 10995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Hyundai Santa Fe Sport Luxury  | AWD | LEATHER SEATS | PANORAMIC SUNROOF |",
-      "vin": "5NMZUDLB6JH081961",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/265e6eee101a.html",
-      "year": 2018,
+      "name": "2017 Hyundai Tucson SE | SUNROOF | LEATHER | AWD |",
+      "vin": "KM8J3CA44HU580223",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/6b14cb301ff0.html",
+      "year": 2017,
       "make": "Hyundai",
-      "model": "Santa Fe",
+      "model": "Tucson",
       "condition": "used",
-      "price": 18995.0,
+      "price": 15995.0,
       "price_currency": "CAD"
     },
     {
@@ -61,17 +50,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Toyota Corolla LE | HEATED SEATS | BACK UP CAMERA | BLUETOOTH |",
-      "vin": "2T1BURHE8JC058723",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/13009c98e3c4.html",
-      "year": 2018,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 14995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Ford Explorer Limited | 4WD | LEATHER SEATING | PANORAMIC VISTA ROOF |",
       "vin": "1FM5K8F84KGA00987",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/037b64e07698.html",
@@ -94,17 +72,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Toyota Corolla Hatchback ",
-      "vin": "JTNK4RBE1K3008292",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/b085dfe19a7e.html",
-      "year": 2019,
-      "make": "Toyota",
-      "model": "Corolla Hatchback",
-      "condition": "used",
-      "price": 18995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Hyundai Elantra Preferred w/Sun & Safety Package",
       "vin": "KMHD84LF5LU898556",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/dcd42eb32d7b.html",
@@ -116,6 +83,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Hyundai Elantra Ultimate | LEATHER SEATING | POWER SUNROOF | INFINITY PREMIUM AUDIO |",
+      "vin": "KMHD84LF6LU910259",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/d71d101a052c.html",
+      "year": 2020,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 13995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Hyundai Kona Preferred  | ALL-WHEEL DRIVE | HEATED SEATS & STEERING WHEEL |",
       "vin": "KM8K2CAA5LU582214",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/32a984223aad.html",
@@ -124,17 +102,6 @@
       "model": "Kona",
       "condition": "used",
       "price": 18995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Hyundai Santa Fe Preferred",
-      "vin": "5NMS3CAD5LH137166",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/512970d22925.html",
-      "year": 2020,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 21995.0,
       "price_currency": "CAD"
     },
     {
@@ -171,14 +138,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Hyundai Kona Trend | APPLE CAR PLAY  | HEATED SEATS & STEERING WHEEL |",
-      "vin": "KM8K3CA55MU634460",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/338b4dc6bbcd.html",
+      "name": "2021 Hyundai Santa Fe Hybrid Preferred AWD w/Trend Package | HEATED SEATS | SUNROOF | LEATHER |",
+      "vin": "KM8S3DA11MU009704",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/e18fef3d4d32.html",
       "year": 2021,
       "make": "Hyundai",
-      "model": "Kona",
+      "model": "Santa Fe Hybrid",
       "condition": "used",
-      "price": 19995.0,
+      "price": 26995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Santa Fe Hybrid Preferred w/Trend Package",
+      "vin": "KM8S3DA11MU009699",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/5de0a2b89062.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "used",
+      "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Tucson Ultimate| LEATHER | PANO-SUNROOF | VENTILATED & HEATED SEATS |",
+      "vin": "KM8J3CAL0MU353600",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/cf95d7592c74.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 21795.0,
       "price_currency": "CAD"
     },
     {
@@ -193,6 +182,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Mazda CX-30 GT",
+      "vin": "3MVDMBDL6MM218337",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/d46c4a4c347f.html",
+      "year": 2021,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "used",
+      "price": 28995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Nissan Rogue SV",
+      "vin": "5N1AT3BB6MC836780",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/b97938657740.html",
+      "year": 2021,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 21995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Tesla Model Y Long Range  DUAL MOTOR ALL-WHEEL DRIVE | GLASS PANORAMIC ROOF |",
       "vin": "5YJYGDEE8MF087535",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/4769a866a1a5.html",
@@ -204,6 +215,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Tesla Model Y Long Range",
+      "vin": "5YJYGDEE2MF086073",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/33268d0c6473.html",
+      "year": 2021,
+      "make": "Tesla",
+      "model": "Model Y",
+      "condition": "used",
+      "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Toyota RAV4 XLE | HEATED SEATS & STEERING WHEEL | SUNROOF | POWER LIFTGATE |",
       "vin": "2T3R1RFV1MW140250",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/fcab4319b64b.html",
@@ -212,6 +234,17 @@
       "model": "RAV4",
       "condition": "used",
       "price": 34495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Honda CR-V Sport",
+      "vin": "2HKRW2H4XNH204310",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/06362ab0ddbf.html",
+      "year": 2022,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 32995.0,
       "price_currency": "CAD"
     },
     {
@@ -259,28 +292,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Colorado 4WD LT | CREW CAB | KEYLESS ENTRY |",
-      "vin": "1GCPTCEK5P1162387",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/1f3539da706d.html",
-      "year": 2023,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "used",
-      "price": 42995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 LARIAT POWERBOOST| NO ACCIDENTS | LEATHER | HEATED-COOLED SEATS",
-      "vin": "1FTFW1ED1PFA59740",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/93ae2ae1ed9f.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 47895.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Honda Passport TrailSport | AWD | RUGGED OFF-ROAD STYLE | LEATHER SEATS |",
       "vin": "5FNYF8H64PB501607",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/4766f95563ae.html",
@@ -292,17 +303,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai Kona Electric Ultimate | LEATHER | HEAD-UP DISPLAY | VENTILATED SEATS |",
-      "vin": "KM8K33AG8PU189718",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/df86cd803d95.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "used",
-      "price": 31995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Jeep Compass Limited | 4X4 | LEATHER | LOW KILOMETERS |",
       "vin": "3C4NJDCN7PT541741",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/838ffd01b785.html",
@@ -311,17 +311,6 @@
       "model": "Compass",
       "condition": "used",
       "price": 25995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Maxima Sedan SL| 300 HP V6 | LEATHER | DUAL-PANEL PANORAMIC SUNROOF |",
-      "vin": "1N4AA6DV8PC509729",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/490f43fca67e.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Maxima",
-      "condition": "used",
-      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -369,28 +358,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Tucson Hybrid Ultimate",
-      "vin": "KM8JCCD19RU222716",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/486bdf8ad3a0.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "used",
-      "price": 37995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Jeep Grand Cherokee Limited  | NAVIGATION SYSTEM |REMOTE ENGINE START |",
-      "vin": "1C4RJHBG7RC187357",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/318772382513.html",
-      "year": 2024,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 35995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Jeep Wrangler 4xe Sahara | HEATED FRONT SEATS | KEYLESS START |",
       "vin": "1C4RJXP69RW215216",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/0f57bc2386b3.html",
@@ -410,17 +377,6 @@
       "model": "Seltos",
       "condition": "used",
       "price": 32995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue SV Moonroof",
-      "vin": "JN8BT3BB3RW289583",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/5f88aa95007d.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
@@ -454,17 +410,6 @@
       "model": "RAV4 Hybrid Hybrid",
       "condition": "used",
       "price": 48995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Audi Q3 quattro AWD | LOW KILOMETERS | LEATHER |",
-      "vin": "WA1AUCF30S1076028",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/510c88a5a33c.html",
-      "year": 2025,
-      "make": "Audi",
-      "model": "Q3",
-      "condition": "used",
-      "price": 35695.0,
       "price_currency": "CAD"
     },
     {
@@ -630,17 +575,6 @@
       "model": "Taos",
       "condition": "used",
       "price": 25988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Tiguan Highline R-Line",
-      "vin": "3VVLR7RM8SM053922",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/2b7d911c5c79.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 42995.0,
       "price_currency": "CAD"
     },
     {
