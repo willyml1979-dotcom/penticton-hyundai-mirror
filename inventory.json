@@ -1,7 +1,7 @@
 {
   "dealership": "Penticton Hyundai",
-  "generated_at": "2026-12-10T18:40:14",
-  "vehicle_count": 210,
+  "generated_at": "2026-12-10T19:09:39",
+  "vehicle_count": 200,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -523,17 +523,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Tucson Preferred w/Trend Pkg  | LEATHER SEATS | SUNROOF |",
-      "vin": "KM8JCCDE4SU427577",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/b3624dafb282.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 34995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Kia Sportage EX Premium | NO ACCIDENTS | BC VEHICLE |HEATED SEATS",
       "vin": "KNDPVCDFXS7343960",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/used/c0cf37dbbc2d.html",
@@ -740,17 +729,6 @@
       "model": "Elantra Hybrid",
       "condition": "new",
       "price": 33749.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Hybrid Luxury",
-      "vin": "KMHLN4DJ9TU217743",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/cd1dbc4de83f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra Hybrid",
-      "condition": "new",
-      "price": 34199.0,
       "price_currency": "CAD"
     },
     {
@@ -1007,17 +985,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Kona N Line Ultimate | LEATHER SEATS | SUNROOF |",
-      "vin": "KM8HECA37TU439851",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/6b885a33f4d7.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 40799.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Kona 1.6T N Line AWD | LEATHER SEATS | SUNROOF |",
       "vin": "KM8HACA30TU478342",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/01dbbdfe6b77.html",
@@ -1139,17 +1106,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Santa Fe Hybrid Luxury |   MULTI-ZONE A/C |  LEATHER SEATS |",
-      "vin": "KM8P3DG11TU189505",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/7ade7107f46e.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 55749.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Santa Fe Hybrid Ultimate Calligraphy | LEATHER SEATS | SUNROOF |",
       "vin": "KM8P5DG1XTU199069",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/46b79aeb67b5.html",
@@ -1158,17 +1114,6 @@
       "model": "Santa Fe Hybrid",
       "condition": "new",
       "price": 59349.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Santa Fe Hybrid Preferred AWD w/Trend Pkg",
-      "vin": "KM8P3DG10TU199202",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/7e2d4c0d2b1b.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 50449.0,
       "price_currency": "CAD"
     },
     {
@@ -1304,17 +1249,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate | PANORAMIC ROOF | LEATHER SEATS |",
-      "vin": "KM8JCDD11TU427976",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/1b9a37021093.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50199.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Tucson Hybrid Ultimate | SUNROOF | LEATHER SEATS |",
       "vin": "KM8JCDD12TU437240",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/ab94faf44edb.html",
@@ -1329,17 +1263,6 @@
       "name": "2026 Hyundai Tucson Hybrid Ultimate | HEATED FRONT SEAT  | HEATED STEERING WHEEL |",
       "vin": "KM8JCDD1XTU441245",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/15ad41a6f9f8.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50199.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate | SUNROOF | LEATHER SEATS |",
-      "vin": "KM8JCDD19TU454066",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/47c6cd646fa7.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson Hybrid",
@@ -1370,28 +1293,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate | PANORAMIC ROOF | LEATHER SEATS |",
-      "vin": "KM8JCDD11TU452635",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/3b37e0b6bf6f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50199.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate | PANORAMIC ROOF | LEATHER SEATS |",
-      "vin": "KM8JCDD16TU427519",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/c5d1c81eaa8c.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50199.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Tucson Hybrid Ultimate | SUNROOF | LEATHER SEATS |",
       "vin": "KM8JCDD12TU440364",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/4078e53bbcb7.html",
@@ -1403,31 +1304,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Hybrid N-Line | PANORAMIC ROOF | LEATHER SEATS |",
-      "vin": "KM8JCDD19TU474558",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/0b3594b4ec06.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 45949.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Tucson Hybrid Ultimate | SUNROOF | LEATHER SEATS |",
       "vin": "KM8JCDD17TU437797",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/3872e99598ed.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50199.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate | NAVIGATION | LEATHER SEATS |",
-      "vin": "KM8JCDD12TU439375",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/de3c2769d9fa.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson Hybrid",
@@ -1513,28 +1392,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred AWD | LEATHER STEERING WHEEL | DUAL CLIMATE CONTROL |",
-      "vin": "3KMJBCDE3TE038921",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/076d0d1a0bc8.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 37249.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred | REMOTE ENGINE START | KEYLESS ENTRY |",
-      "vin": "KM8JBCDE1TU480838",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/05c6fa4207d4.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 37499.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Tucson Preferred | REMOTE ENGINE START | KEYLESS ENTRY |",
       "vin": "KM8JBCDE2TU480931",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/e6f0f48bb30b.html",
@@ -1568,58 +1425,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred",
-      "vin": "KM8JBCDE4TU492546",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/3e8168fabd54.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 37649.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred",
+      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
       "vin": "KM8JCCDEXTU494055",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/1db33afb05cc.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 41349.0,
+      "price": 41499.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred",
-      "vin": "KM8JCCDE8TU494572",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/e59a2fe8b42b.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 41699.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred",
+      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
       "vin": "KM8JCCDE6TU494568",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/ba13637249bb.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 41699.0,
+      "price": 41849.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred",
+      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
       "vin": "KM8JCCDE5TU494528",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/78ff8d0fdc48.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 41699.0,
+      "price": 41849.0,
       "price_currency": "CAD"
     },
     {
@@ -1630,18 +1465,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 37349.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred",
-      "vin": "KM8JBCDE3TU495518",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/d105932861df.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 37999.0,
+      "price": 37499.0,
       "price_currency": "CAD"
     },
     {
@@ -1652,18 +1476,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 37999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred",
-      "vin": "KM8JBCDE1TU494271",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/3b9cd49e7eb7.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 37649.0,
+      "price": 38149.0,
       "price_currency": "CAD"
     },
     {
@@ -1679,17 +1492,6 @@
     },
     {
       "name": "2026 Hyundai Tucson Preferred",
-      "vin": "KM8JCCDE4TU503705",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/b97c7e702aa3.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 41849.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred",
       "vin": "KM8JCCDE8TU504968",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/09811b1a32d9.html",
       "year": 2026,
@@ -1700,14 +1502,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Venue Preferred",
-      "vin": "KMHRC8A34TU486200",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/bdd0775d8bc0.html",
+      "name": "2026 Hyundai Tucson Preferred | POWER DOOR LOCKS | HEATED FRONT SEAT |",
+      "vin": "KM8JBCDE9TU475774",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/e148bd7c95e2.html",
       "year": 2026,
       "make": "Hyundai",
-      "model": "Venue",
+      "model": "Tucson",
       "condition": "new",
-      "price": 26249.0,
+      "price": 37499.0,
       "price_currency": "CAD"
     },
     {
@@ -1718,18 +1520,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 27049.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Venue Preferred",
-      "vin": "KMHRC8A32TU497342",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/a1e8d2e1a5de.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "new",
-      "price": 26599.0,
+      "price": 27199.0,
       "price_currency": "CAD"
     },
     {
@@ -1821,9 +1612,53 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Hyundai IONIQ 5 Ultimate",
+      "vin": "KM8KRDDC1VU432649",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/1ebaa5e2efc2.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 66249.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai IONIQ 5 Ultimate",
+      "vin": "KM8KRDDC9VU435864",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/2586b860cedb.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 66249.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai IONIQ 5 Ultimate",
+      "vin": "KM8KRDDC4VU435576",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/441455fffe1c.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 66249.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai IONIQ 5 Ultimate",
+      "vin": "KM8KRDDC5VU435571",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/d55438a5dba7.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "condition": "new",
+      "price": 66249.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Hyundai IONIQ 5 Preferred",
-      "vin": "KM8KNDDC1VU432064",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/ee1527058bfc.html",
+      "vin": "KM8KNDDC1VU435790",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/39936d567e7b.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "IONIQ 5",
@@ -1833,8 +1668,8 @@
     },
     {
       "name": "2027 Hyundai IONIQ 5 Ultimate",
-      "vin": "KM8KRDDCXVU432035",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/56fbe1b9575b.html",
+      "vin": "KM8KRDDC7VU436205",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/5132c8c59d47.html",
       "year": 2027,
       "make": "Hyundai",
       "model": "IONIQ 5",
@@ -1876,17 +1711,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai IONIQ 9 Ultimate Calligraphy +",
-      "vin": "KM8MYFS52VA030765",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/b346979baffc.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "IONIQ 9",
-      "condition": "new",
-      "price": 83999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Hyundai Kona Electric Preferred",
       "vin": "KM8HC3A69VU048803",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/bb0df9bd6ff6.html",
@@ -1906,6 +1730,17 @@
       "model": "Kona Electric",
       "condition": "new",
       "price": 46649.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Electric Preferred",
+      "vin": "KM8HD3A64VU049130",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/33970247fb32.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 48899.0,
       "price_currency": "CAD"
     },
     {
@@ -1954,6 +1789,28 @@
     },
     {
       "name": "2027 Hyundai Kona Electric Preferred",
+      "vin": "KM8HC3A61VU050576",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/16fd2faa2dc8.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 46649.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Electric Preferred",
+      "vin": "KM8HD3A61VU051725",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/4d0b956fb4a5.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 48899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Electric Preferred",
       "vin": "KM8HD3A63VU050902",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/b57ed5346110.html",
       "year": 2027,
@@ -1965,6 +1822,17 @@
     },
     {
       "name": "2027 Hyundai Kona Electric Preferred",
+      "vin": "KM8HE3A65VU051806",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/82797d00ef46.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 51999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Electric Preferred",
       "vin": "KM8HE3A68VU051122",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/14ad54afb0bb.html",
       "year": 2027,
@@ -1972,17 +1840,6 @@
       "model": "Kona Electric",
       "condition": "new",
       "price": 51449.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Kona Preferred",
-      "vin": "KM8HBCAB2VU502535",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/50c487b23a53.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 34599.0,
       "price_currency": "CAD"
     },
     {
@@ -2038,17 +1895,6 @@
       "model": "Kona",
       "condition": "new",
       "price": 31749.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Kona Preferred",
-      "vin": "KM8HD3A64VU049130",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/082a7be360c1.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 48899.0,
       "price_currency": "CAD"
     },
     {
@@ -2173,6 +2019,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Hyundai Palisade Hybrid Hybrid Luxury AWD 8-Passenger with 360 Camera",
+      "vin": "KM8RKESA4VU165971",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/ae4353ed7ac4.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid Hybrid",
+      "condition": "new",
+      "price": 64699.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy Night",
       "vin": "KM8RMESA5VU159543",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/cb7e74f4e389.html",
@@ -2184,6 +2041,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy AWD with 360 Camera",
+      "vin": "KM8RMESA0VU168375",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/066b506b93a0.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 69449.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy AWD with 360 Camera",
+      "vin": "KM8RMESA8VU168334",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/3b3fac87ee45.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 69449.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy AWD with 360 Camera",
+      "vin": "KM8RMESA6VU167876",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/ecdd2bbe8f8c.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 69449.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Hyundai Palisade Preferred Trend",
       "vin": "KM8RGES29VU142664",
       "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/7baad62ec00f.html",
@@ -2192,17 +2082,6 @@
       "model": "Palisade",
       "condition": "new",
       "price": 58049.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Santa Fe Hybrid Luxury",
-      "vin": "KM8P3DG18VU219683",
-      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/34b5bc5eb0fd.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 56999.0,
       "price_currency": "CAD"
     },
     {
@@ -2313,6 +2192,17 @@
       "model": "Sonata Hybrid",
       "condition": "new",
       "price": 39549.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Venue Preferred",
+      "vin": "KMHRC8A35VU510751",
+      "url": "https://willyml1979-dotcom.github.io/penticton-hyundai-mirror/new/4ad251bd5ddc.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 27999.0,
       "price_currency": "CAD"
     }
   ]
